@@ -94,7 +94,7 @@ if (isUpdateMode) {
 	generatedFiles.set(
 		"upstream.json",
 		encodeUtf8(
-			`${JSON.stringify({ repository: upstreamSource.repository, commit: upstreamCommit }, null, 2)}\n`,
+			`${JSON.stringify({ repository: upstreamSource.repository, commit: upstreamCommit }, null, "\t")}\n`,
 		),
 	);
 }
