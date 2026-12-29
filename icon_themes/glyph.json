@@ -79,6 +79,14 @@
 					"collapsed": "./icons/folders/folder-orange.svg",
 					"expanded": "./icons/folders/folder-orange.svg"
 				},
+				".KADENCE": {
+					"collapsed": "./icons/folders/folder-kadence.svg",
+					"expanded": "./icons/folders/folder-kadence.svg"
+				},
+				".KOTLIN": {
+					"collapsed": "./icons/folders/folder-purple.svg",
+					"expanded": "./icons/folders/folder-purple.svg"
+				},
 				".MOON": {
 					"collapsed": "./icons/folders/folder-moon.svg",
 					"expanded": "./icons/folders/folder-moon.svg"
@@ -199,6 +207,14 @@
 					"collapsed": "./icons/folders/folder-orange.svg",
 					"expanded": "./icons/folders/folder-orange.svg"
 				},
+				".kadence": {
+					"collapsed": "./icons/folders/folder-kadence.svg",
+					"expanded": "./icons/folders/folder-kadence.svg"
+				},
+				".kotlin": {
+					"collapsed": "./icons/folders/folder-purple.svg",
+					"expanded": "./icons/folders/folder-purple.svg"
+				},
 				".moon": {
 					"collapsed": "./icons/folders/folder-moon.svg",
 					"expanded": "./icons/folders/folder-moon.svg"
@@ -255,6 +271,14 @@
 					"collapsed": "./icons/folders/folder-android.svg",
 					"expanded": "./icons/folders/folder-android.svg"
 				},
+				"ANDROIDAPP": {
+					"collapsed": "./icons/folders/folder-android.svg",
+					"expanded": "./icons/folders/folder-android.svg"
+				},
+				"ANDROIDTEST": {
+					"collapsed": "./icons/folders/folder-red-code.svg",
+					"expanded": "./icons/folders/folder-red-code.svg"
+				},
 				"ANGULAR": {
 					"collapsed": "./icons/folders/folder-angular.svg",
 					"expanded": "./icons/folders/folder-angular.svg"
@@ -284,6 +308,14 @@
 					"expanded": "./icons/folders/folder-aws.svg"
 				},
 				"Android": {
+					"collapsed": "./icons/folders/folder-android.svg",
+					"expanded": "./icons/folders/folder-android.svg"
+				},
+				"AndroidTest": {
+					"collapsed": "./icons/folders/folder-red-code.svg",
+					"expanded": "./icons/folders/folder-red-code.svg"
+				},
+				"Androidapp": {
 					"collapsed": "./icons/folders/folder-android.svg",
 					"expanded": "./icons/folders/folder-android.svg"
 				},
@@ -435,6 +467,14 @@
 					"collapsed": "./icons/folders/folder-database.svg",
 					"expanded": "./icons/folders/folder-database.svg"
 				},
+				"DEBUG": {
+					"collapsed": "./icons/folders/folder-green.svg",
+					"expanded": "./icons/folders/folder-green.svg"
+				},
+				"DI": {
+					"collapsed": "./icons/folders/folder-providers.svg",
+					"expanded": "./icons/folders/folder-providers.svg"
+				},
 				"DIST": {
 					"collapsed": "./icons/folders/folder-purple-outline.svg",
 					"expanded": "./icons/folders/folder-purple-outline.svg"
@@ -486,6 +526,14 @@
 				"Db": {
 					"collapsed": "./icons/folders/folder-database.svg",
 					"expanded": "./icons/folders/folder-database.svg"
+				},
+				"Debug": {
+					"collapsed": "./icons/folders/folder-green.svg",
+					"expanded": "./icons/folders/folder-green.svg"
+				},
+				"Di": {
+					"collapsed": "./icons/folders/folder-providers.svg",
+					"expanded": "./icons/folders/folder-providers.svg"
 				},
 				"Dist": {
 					"collapsed": "./icons/folders/folder-purple-outline.svg",
@@ -635,6 +683,10 @@
 					"collapsed": "./icons/folders/folder-images.svg",
 					"expanded": "./icons/folders/folder-images.svg"
 				},
+				"IMG": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
+				},
 				"INTERCEPTOR": {
 					"collapsed": "./icons/folders/folder-interceptors.svg",
 					"expanded": "./icons/folders/folder-interceptors.svg"
@@ -659,11 +711,19 @@
 					"collapsed": "./icons/folders/folder-ios.svg",
 					"expanded": "./icons/folders/folder-ios.svg"
 				},
+				"IOSAPP": {
+					"collapsed": "./icons/folders/folder-ios.svg",
+					"expanded": "./icons/folders/folder-ios.svg"
+				},
 				"Image": {
 					"collapsed": "./icons/folders/folder-images.svg",
 					"expanded": "./icons/folders/folder-images.svg"
 				},
 				"Images": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
+				},
+				"Img": {
 					"collapsed": "./icons/folders/folder-images.svg",
 					"expanded": "./icons/folders/folder-images.svg"
 				},
@@ -691,6 +751,10 @@
 					"collapsed": "./icons/folders/folder-ios.svg",
 					"expanded": "./icons/folders/folder-ios.svg"
 				},
+				"Iosapp": {
+					"collapsed": "./icons/folders/folder-ios.svg",
+					"expanded": "./icons/folders/folder-ios.svg"
+				},
 				"JAVA": {
 					"collapsed": "./icons/folders/folder-java.svg",
 					"expanded": "./icons/folders/folder-java.svg"
@@ -714,6 +778,14 @@
 				"Js": {
 					"collapsed": "./icons/folders/folder-js.svg",
 					"expanded": "./icons/folders/folder-js.svg"
+				},
+				"KOTLIN": {
+					"collapsed": "./icons/folders/folder-purple.svg",
+					"expanded": "./icons/folders/folder-purple.svg"
+				},
+				"Kotlin": {
+					"collapsed": "./icons/folders/folder-purple.svg",
+					"expanded": "./icons/folders/folder-purple.svg"
 				},
 				"L10N": {
 					"collapsed": "./icons/folders/folder-i18n.svg",
@@ -807,6 +879,10 @@
 					"collapsed": "./icons/folders/folder-mail.svg",
 					"expanded": "./icons/folders/folder-mail.svg"
 				},
+				"MAIN": {
+					"collapsed": "./icons/folders/folder-yellow.svg",
+					"expanded": "./icons/folders/folder-yellow.svg"
+				},
 				"MAVEN": {
 					"collapsed": "./icons/folders/folder-maven.svg",
 					"expanded": "./icons/folders/folder-maven.svg"
@@ -851,6 +927,10 @@
 					"collapsed": "./icons/folders/folder-mail.svg",
 					"expanded": "./icons/folders/folder-mail.svg"
 				},
+				"Main": {
+					"collapsed": "./icons/folders/folder-yellow.svg",
+					"expanded": "./icons/folders/folder-yellow.svg"
+				},
 				"Maven": {
 					"collapsed": "./icons/folders/folder-maven.svg",
 					"expanded": "./icons/folders/folder-maven.svg"
@@ -883,6 +963,10 @@
 					"collapsed": "./icons/folders/folder-mongo.svg",
 					"expanded": "./icons/folders/folder-mongo.svg"
 				},
+				"NAVIGATION": {
+					"collapsed": "./icons/folders/folder-router.svg",
+					"expanded": "./icons/folders/folder-router.svg"
+				},
 				"NETLIFY": {
 					"collapsed": "./icons/folders/folder-netlify.svg",
 					"expanded": "./icons/folders/folder-netlify.svg"
@@ -894,6 +978,10 @@
 				"NODE_MODULES": {
 					"collapsed": "./icons/folders/folder-node-modules.svg",
 					"expanded": "./icons/folders/folder-node-modules.svg"
+				},
+				"Navigation": {
+					"collapsed": "./icons/folders/folder-router.svg",
+					"expanded": "./icons/folders/folder-router.svg"
 				},
 				"Netlify": {
 					"collapsed": "./icons/folders/folder-netlify.svg",
@@ -918,6 +1006,10 @@
 				"PAGES": {
 					"collapsed": "./icons/folders/folder-sky-code.svg",
 					"expanded": "./icons/folders/folder-sky-code.svg"
+				},
+				"PHOTOS": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
 				},
 				"PIPE": {
 					"collapsed": "./icons/folders/folder-pipes.svg",
@@ -951,6 +1043,10 @@
 					"collapsed": "./icons/folders/folder-sky-code.svg",
 					"expanded": "./icons/folders/folder-sky-code.svg"
 				},
+				"Photos": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
+				},
 				"Pipe": {
 					"collapsed": "./icons/folders/folder-pipes.svg",
 					"expanded": "./icons/folders/folder-pipes.svg"
@@ -983,6 +1079,10 @@
 					"collapsed": "./icons/folders/folder-react.svg",
 					"expanded": "./icons/folders/folder-react.svg"
 				},
+				"RES": {
+					"collapsed": "./icons/folders/folder-assets.svg",
+					"expanded": "./icons/folders/folder-assets.svg"
+				},
 				"RESOURCES": {
 					"collapsed": "./icons/folders/folder-assets.svg",
 					"expanded": "./icons/folders/folder-assets.svg"
@@ -1002,6 +1102,10 @@
 				"React": {
 					"collapsed": "./icons/folders/folder-react.svg",
 					"expanded": "./icons/folders/folder-react.svg"
+				},
+				"Res": {
+					"collapsed": "./icons/folders/folder-assets.svg",
+					"expanded": "./icons/folders/folder-assets.svg"
 				},
 				"Resources": {
 					"collapsed": "./icons/folders/folder-assets.svg",
@@ -1026,6 +1130,14 @@
 				"SCREENS": {
 					"collapsed": "./icons/folders/folder-sky-code.svg",
 					"expanded": "./icons/folders/folder-sky-code.svg"
+				},
+				"SCREENSHOT": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
+				},
+				"SCREENSHOTS": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
 				},
 				"SCRIPTS": {
 					"collapsed": "./icons/folders/folder-red-code.svg",
@@ -1102,6 +1214,14 @@
 				"Screens": {
 					"collapsed": "./icons/folders/folder-sky-code.svg",
 					"expanded": "./icons/folders/folder-sky-code.svg"
+				},
+				"Screenshot": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
+				},
+				"Screenshots": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
 				},
 				"Scripts": {
 					"collapsed": "./icons/folders/folder-red-code.svg",
@@ -1303,6 +1423,18 @@
 					"collapsed": "./icons/folders/folder-android.svg",
 					"expanded": "./icons/folders/folder-android.svg"
 				},
+				"androidTest": {
+					"collapsed": "./icons/folders/folder-red-code.svg",
+					"expanded": "./icons/folders/folder-red-code.svg"
+				},
+				"androidapp": {
+					"collapsed": "./icons/folders/folder-android.svg",
+					"expanded": "./icons/folders/folder-android.svg"
+				},
+				"androidtest": {
+					"collapsed": "./icons/folders/folder-red-code.svg",
+					"expanded": "./icons/folders/folder-red-code.svg"
+				},
 				"angular": {
 					"collapsed": "./icons/folders/folder-angular.svg",
 					"expanded": "./icons/folders/folder-angular.svg"
@@ -1398,6 +1530,14 @@
 				"db": {
 					"collapsed": "./icons/folders/folder-database.svg",
 					"expanded": "./icons/folders/folder-database.svg"
+				},
+				"debug": {
+					"collapsed": "./icons/folders/folder-green.svg",
+					"expanded": "./icons/folders/folder-green.svg"
+				},
+				"di": {
+					"collapsed": "./icons/folders/folder-providers.svg",
+					"expanded": "./icons/folders/folder-providers.svg"
 				},
 				"dist": {
 					"collapsed": "./icons/folders/folder-purple-outline.svg",
@@ -1495,6 +1635,10 @@
 					"collapsed": "./icons/folders/folder-images.svg",
 					"expanded": "./icons/folders/folder-images.svg"
 				},
+				"img": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
+				},
 				"interceptor": {
 					"collapsed": "./icons/folders/folder-interceptors.svg",
 					"expanded": "./icons/folders/folder-interceptors.svg"
@@ -1519,6 +1663,10 @@
 					"collapsed": "./icons/folders/folder-ios.svg",
 					"expanded": "./icons/folders/folder-ios.svg"
 				},
+				"iosapp": {
+					"collapsed": "./icons/folders/folder-ios.svg",
+					"expanded": "./icons/folders/folder-ios.svg"
+				},
 				"java": {
 					"collapsed": "./icons/folders/folder-java.svg",
 					"expanded": "./icons/folders/folder-java.svg"
@@ -1530,6 +1678,10 @@
 				"js": {
 					"collapsed": "./icons/folders/folder-js.svg",
 					"expanded": "./icons/folders/folder-js.svg"
+				},
+				"kotlin": {
+					"collapsed": "./icons/folders/folder-purple.svg",
+					"expanded": "./icons/folders/folder-purple.svg"
 				},
 				"l10n": {
 					"collapsed": "./icons/folders/folder-i18n.svg",
@@ -1583,6 +1735,10 @@
 					"collapsed": "./icons/folders/folder-mail.svg",
 					"expanded": "./icons/folders/folder-mail.svg"
 				},
+				"main": {
+					"collapsed": "./icons/folders/folder-yellow.svg",
+					"expanded": "./icons/folders/folder-yellow.svg"
+				},
 				"maven": {
 					"collapsed": "./icons/folders/folder-maven.svg",
 					"expanded": "./icons/folders/folder-maven.svg"
@@ -1615,6 +1771,10 @@
 					"collapsed": "./icons/folders/folder-mongo.svg",
 					"expanded": "./icons/folders/folder-mongo.svg"
 				},
+				"navigation": {
+					"collapsed": "./icons/folders/folder-router.svg",
+					"expanded": "./icons/folders/folder-router.svg"
+				},
 				"netlify": {
 					"collapsed": "./icons/folders/folder-netlify.svg",
 					"expanded": "./icons/folders/folder-netlify.svg"
@@ -1634,6 +1794,10 @@
 				"pages": {
 					"collapsed": "./icons/folders/folder-sky-code.svg",
 					"expanded": "./icons/folders/folder-sky-code.svg"
+				},
+				"photos": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
 				},
 				"pipe": {
 					"collapsed": "./icons/folders/folder-pipes.svg",
@@ -1667,6 +1831,10 @@
 					"collapsed": "./icons/folders/folder-react.svg",
 					"expanded": "./icons/folders/folder-react.svg"
 				},
+				"res": {
+					"collapsed": "./icons/folders/folder-assets.svg",
+					"expanded": "./icons/folders/folder-assets.svg"
+				},
 				"resources": {
 					"collapsed": "./icons/folders/folder-assets.svg",
 					"expanded": "./icons/folders/folder-assets.svg"
@@ -1690,6 +1858,14 @@
 				"screens": {
 					"collapsed": "./icons/folders/folder-sky-code.svg",
 					"expanded": "./icons/folders/folder-sky-code.svg"
+				},
+				"screenshot": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
+				},
+				"screenshots": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
 				},
 				"scripts": {
 					"collapsed": "./icons/folders/folder-red-code.svg",
@@ -4434,7 +4610,7 @@
 				"Kts": "kotlin",
 				"LANG": "i18n",
 				"LEEX": "elixir",
-				"LESS": "less",
+				"LESS": "brackets-sky",
 				"LIQUID": "liquid",
 				"LOCK": "lock",
 				"LTX": "tex",
@@ -4443,7 +4619,7 @@
 				"LUCEE": "coldfusion",
 				"Lang": "i18n",
 				"Leex": "elixir",
-				"Less": "less",
+				"Less": "brackets-sky",
 				"Liquid": "liquid",
 				"Lock": "lock",
 				"Ltx": "tex",
@@ -5136,7 +5312,7 @@
 				"kts": "kotlin",
 				"lang": "i18n",
 				"leex": "elixir",
-				"less": "less",
+				"less": "brackets-sky",
 				"liquid": "liquid",
 				"lock": "lock",
 				"ltx": "tex",
@@ -5782,6 +5958,9 @@
 				},
 				"folder-js": {
 					"path": "./icons/folders/folder-js.svg"
+				},
+				"folder-kadence": {
+					"path": "./icons/folders/folder-kadence.svg"
 				},
 				"folder-layout": {
 					"path": "./icons/folders/folder-layout.svg"
@@ -6581,6 +6760,14 @@
 					"collapsed": "./icons/folders/folder-orange.svg",
 					"expanded": "./icons/folders/folder-orange.svg"
 				},
+				".KADENCE": {
+					"collapsed": "./icons/folders/folder-kadence.svg",
+					"expanded": "./icons/folders/folder-kadence.svg"
+				},
+				".KOTLIN": {
+					"collapsed": "./icons/folders/folder-purple.svg",
+					"expanded": "./icons/folders/folder-purple.svg"
+				},
 				".MOON": {
 					"collapsed": "./icons/folders/folder-moon.svg",
 					"expanded": "./icons/folders/folder-moon.svg"
@@ -6701,6 +6888,14 @@
 					"collapsed": "./icons/folders/folder-orange.svg",
 					"expanded": "./icons/folders/folder-orange.svg"
 				},
+				".kadence": {
+					"collapsed": "./icons/folders/folder-kadence.svg",
+					"expanded": "./icons/folders/folder-kadence.svg"
+				},
+				".kotlin": {
+					"collapsed": "./icons/folders/folder-purple.svg",
+					"expanded": "./icons/folders/folder-purple.svg"
+				},
 				".moon": {
 					"collapsed": "./icons/folders/folder-moon.svg",
 					"expanded": "./icons/folders/folder-moon.svg"
@@ -6757,6 +6952,14 @@
 					"collapsed": "./icons/folders/folder-android.svg",
 					"expanded": "./icons/folders/folder-android.svg"
 				},
+				"ANDROIDAPP": {
+					"collapsed": "./icons/folders/folder-android.svg",
+					"expanded": "./icons/folders/folder-android.svg"
+				},
+				"ANDROIDTEST": {
+					"collapsed": "./icons/folders/folder-red-code.svg",
+					"expanded": "./icons/folders/folder-red-code.svg"
+				},
 				"ANGULAR": {
 					"collapsed": "./icons/folders/folder-angular.svg",
 					"expanded": "./icons/folders/folder-angular.svg"
@@ -6786,6 +6989,14 @@
 					"expanded": "./icons/folders/folder-aws.svg"
 				},
 				"Android": {
+					"collapsed": "./icons/folders/folder-android.svg",
+					"expanded": "./icons/folders/folder-android.svg"
+				},
+				"AndroidTest": {
+					"collapsed": "./icons/folders/folder-red-code.svg",
+					"expanded": "./icons/folders/folder-red-code.svg"
+				},
+				"Androidapp": {
 					"collapsed": "./icons/folders/folder-android.svg",
 					"expanded": "./icons/folders/folder-android.svg"
 				},
@@ -6937,6 +7148,14 @@
 					"collapsed": "./icons/folders/folder-database.svg",
 					"expanded": "./icons/folders/folder-database.svg"
 				},
+				"DEBUG": {
+					"collapsed": "./icons/folders/folder-green.svg",
+					"expanded": "./icons/folders/folder-green.svg"
+				},
+				"DI": {
+					"collapsed": "./icons/folders/folder-providers.svg",
+					"expanded": "./icons/folders/folder-providers.svg"
+				},
 				"DIST": {
 					"collapsed": "./icons/folders/folder-purple-outline.svg",
 					"expanded": "./icons/folders/folder-purple-outline.svg"
@@ -6988,6 +7207,14 @@
 				"Db": {
 					"collapsed": "./icons/folders/folder-database.svg",
 					"expanded": "./icons/folders/folder-database.svg"
+				},
+				"Debug": {
+					"collapsed": "./icons/folders/folder-green.svg",
+					"expanded": "./icons/folders/folder-green.svg"
+				},
+				"Di": {
+					"collapsed": "./icons/folders/folder-providers.svg",
+					"expanded": "./icons/folders/folder-providers.svg"
 				},
 				"Dist": {
 					"collapsed": "./icons/folders/folder-purple-outline.svg",
@@ -7137,6 +7364,10 @@
 					"collapsed": "./icons/folders/folder-images.svg",
 					"expanded": "./icons/folders/folder-images.svg"
 				},
+				"IMG": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
+				},
 				"INTERCEPTOR": {
 					"collapsed": "./icons/folders/folder-interceptors.svg",
 					"expanded": "./icons/folders/folder-interceptors.svg"
@@ -7161,11 +7392,19 @@
 					"collapsed": "./icons/folders/folder-ios.svg",
 					"expanded": "./icons/folders/folder-ios.svg"
 				},
+				"IOSAPP": {
+					"collapsed": "./icons/folders/folder-ios.svg",
+					"expanded": "./icons/folders/folder-ios.svg"
+				},
 				"Image": {
 					"collapsed": "./icons/folders/folder-images.svg",
 					"expanded": "./icons/folders/folder-images.svg"
 				},
 				"Images": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
+				},
+				"Img": {
 					"collapsed": "./icons/folders/folder-images.svg",
 					"expanded": "./icons/folders/folder-images.svg"
 				},
@@ -7193,6 +7432,10 @@
 					"collapsed": "./icons/folders/folder-ios.svg",
 					"expanded": "./icons/folders/folder-ios.svg"
 				},
+				"Iosapp": {
+					"collapsed": "./icons/folders/folder-ios.svg",
+					"expanded": "./icons/folders/folder-ios.svg"
+				},
 				"JAVA": {
 					"collapsed": "./icons/folders/folder-java.svg",
 					"expanded": "./icons/folders/folder-java.svg"
@@ -7216,6 +7459,14 @@
 				"Js": {
 					"collapsed": "./icons/folders/folder-js.svg",
 					"expanded": "./icons/folders/folder-js.svg"
+				},
+				"KOTLIN": {
+					"collapsed": "./icons/folders/folder-purple.svg",
+					"expanded": "./icons/folders/folder-purple.svg"
+				},
+				"Kotlin": {
+					"collapsed": "./icons/folders/folder-purple.svg",
+					"expanded": "./icons/folders/folder-purple.svg"
 				},
 				"L10N": {
 					"collapsed": "./icons/folders/folder-i18n.svg",
@@ -7309,6 +7560,10 @@
 					"collapsed": "./icons/folders/folder-mail.svg",
 					"expanded": "./icons/folders/folder-mail.svg"
 				},
+				"MAIN": {
+					"collapsed": "./icons/folders/folder-yellow.svg",
+					"expanded": "./icons/folders/folder-yellow.svg"
+				},
 				"MAVEN": {
 					"collapsed": "./icons/folders/folder-maven.svg",
 					"expanded": "./icons/folders/folder-maven.svg"
@@ -7353,6 +7608,10 @@
 					"collapsed": "./icons/folders/folder-mail.svg",
 					"expanded": "./icons/folders/folder-mail.svg"
 				},
+				"Main": {
+					"collapsed": "./icons/folders/folder-yellow.svg",
+					"expanded": "./icons/folders/folder-yellow.svg"
+				},
 				"Maven": {
 					"collapsed": "./icons/folders/folder-maven.svg",
 					"expanded": "./icons/folders/folder-maven.svg"
@@ -7385,6 +7644,10 @@
 					"collapsed": "./icons/folders/folder-mongo.svg",
 					"expanded": "./icons/folders/folder-mongo.svg"
 				},
+				"NAVIGATION": {
+					"collapsed": "./icons/folders/folder-router.svg",
+					"expanded": "./icons/folders/folder-router.svg"
+				},
 				"NETLIFY": {
 					"collapsed": "./icons/folders/folder-netlify.svg",
 					"expanded": "./icons/folders/folder-netlify.svg"
@@ -7396,6 +7659,10 @@
 				"NODE_MODULES": {
 					"collapsed": "./icons/folders/folder-node-modules.svg",
 					"expanded": "./icons/folders/folder-node-modules.svg"
+				},
+				"Navigation": {
+					"collapsed": "./icons/folders/folder-router.svg",
+					"expanded": "./icons/folders/folder-router.svg"
 				},
 				"Netlify": {
 					"collapsed": "./icons/folders/folder-netlify.svg",
@@ -7420,6 +7687,10 @@
 				"PAGES": {
 					"collapsed": "./icons/folders/folder-sky-code.svg",
 					"expanded": "./icons/folders/folder-sky-code.svg"
+				},
+				"PHOTOS": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
 				},
 				"PIPE": {
 					"collapsed": "./icons/folders/folder-pipes.svg",
@@ -7453,6 +7724,10 @@
 					"collapsed": "./icons/folders/folder-sky-code.svg",
 					"expanded": "./icons/folders/folder-sky-code.svg"
 				},
+				"Photos": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
+				},
 				"Pipe": {
 					"collapsed": "./icons/folders/folder-pipes.svg",
 					"expanded": "./icons/folders/folder-pipes.svg"
@@ -7485,6 +7760,10 @@
 					"collapsed": "./icons/folders/folder-react.svg",
 					"expanded": "./icons/folders/folder-react.svg"
 				},
+				"RES": {
+					"collapsed": "./icons/folders/folder-assets.svg",
+					"expanded": "./icons/folders/folder-assets.svg"
+				},
 				"RESOURCES": {
 					"collapsed": "./icons/folders/folder-assets.svg",
 					"expanded": "./icons/folders/folder-assets.svg"
@@ -7504,6 +7783,10 @@
 				"React": {
 					"collapsed": "./icons/folders/folder-react.svg",
 					"expanded": "./icons/folders/folder-react.svg"
+				},
+				"Res": {
+					"collapsed": "./icons/folders/folder-assets.svg",
+					"expanded": "./icons/folders/folder-assets.svg"
 				},
 				"Resources": {
 					"collapsed": "./icons/folders/folder-assets.svg",
@@ -7528,6 +7811,14 @@
 				"SCREENS": {
 					"collapsed": "./icons/folders/folder-sky-code.svg",
 					"expanded": "./icons/folders/folder-sky-code.svg"
+				},
+				"SCREENSHOT": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
+				},
+				"SCREENSHOTS": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
 				},
 				"SCRIPTS": {
 					"collapsed": "./icons/folders/folder-red-code.svg",
@@ -7604,6 +7895,14 @@
 				"Screens": {
 					"collapsed": "./icons/folders/folder-sky-code.svg",
 					"expanded": "./icons/folders/folder-sky-code.svg"
+				},
+				"Screenshot": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
+				},
+				"Screenshots": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
 				},
 				"Scripts": {
 					"collapsed": "./icons/folders/folder-red-code.svg",
@@ -7805,6 +8104,18 @@
 					"collapsed": "./icons/folders/folder-android.svg",
 					"expanded": "./icons/folders/folder-android.svg"
 				},
+				"androidTest": {
+					"collapsed": "./icons/folders/folder-red-code.svg",
+					"expanded": "./icons/folders/folder-red-code.svg"
+				},
+				"androidapp": {
+					"collapsed": "./icons/folders/folder-android.svg",
+					"expanded": "./icons/folders/folder-android.svg"
+				},
+				"androidtest": {
+					"collapsed": "./icons/folders/folder-red-code.svg",
+					"expanded": "./icons/folders/folder-red-code.svg"
+				},
 				"angular": {
 					"collapsed": "./icons/folders/folder-angular.svg",
 					"expanded": "./icons/folders/folder-angular.svg"
@@ -7900,6 +8211,14 @@
 				"db": {
 					"collapsed": "./icons/folders/folder-database.svg",
 					"expanded": "./icons/folders/folder-database.svg"
+				},
+				"debug": {
+					"collapsed": "./icons/folders/folder-green.svg",
+					"expanded": "./icons/folders/folder-green.svg"
+				},
+				"di": {
+					"collapsed": "./icons/folders/folder-providers.svg",
+					"expanded": "./icons/folders/folder-providers.svg"
 				},
 				"dist": {
 					"collapsed": "./icons/folders/folder-purple-outline.svg",
@@ -7997,6 +8316,10 @@
 					"collapsed": "./icons/folders/folder-images.svg",
 					"expanded": "./icons/folders/folder-images.svg"
 				},
+				"img": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
+				},
 				"interceptor": {
 					"collapsed": "./icons/folders/folder-interceptors.svg",
 					"expanded": "./icons/folders/folder-interceptors.svg"
@@ -8021,6 +8344,10 @@
 					"collapsed": "./icons/folders/folder-ios.svg",
 					"expanded": "./icons/folders/folder-ios.svg"
 				},
+				"iosapp": {
+					"collapsed": "./icons/folders/folder-ios.svg",
+					"expanded": "./icons/folders/folder-ios.svg"
+				},
 				"java": {
 					"collapsed": "./icons/folders/folder-java.svg",
 					"expanded": "./icons/folders/folder-java.svg"
@@ -8032,6 +8359,10 @@
 				"js": {
 					"collapsed": "./icons/folders/folder-js.svg",
 					"expanded": "./icons/folders/folder-js.svg"
+				},
+				"kotlin": {
+					"collapsed": "./icons/folders/folder-purple.svg",
+					"expanded": "./icons/folders/folder-purple.svg"
 				},
 				"l10n": {
 					"collapsed": "./icons/folders/folder-i18n.svg",
@@ -8085,6 +8416,10 @@
 					"collapsed": "./icons/folders/folder-mail.svg",
 					"expanded": "./icons/folders/folder-mail.svg"
 				},
+				"main": {
+					"collapsed": "./icons/folders/folder-yellow.svg",
+					"expanded": "./icons/folders/folder-yellow.svg"
+				},
 				"maven": {
 					"collapsed": "./icons/folders/folder-maven.svg",
 					"expanded": "./icons/folders/folder-maven.svg"
@@ -8117,6 +8452,10 @@
 					"collapsed": "./icons/folders/folder-mongo.svg",
 					"expanded": "./icons/folders/folder-mongo.svg"
 				},
+				"navigation": {
+					"collapsed": "./icons/folders/folder-router.svg",
+					"expanded": "./icons/folders/folder-router.svg"
+				},
 				"netlify": {
 					"collapsed": "./icons/folders/folder-netlify.svg",
 					"expanded": "./icons/folders/folder-netlify.svg"
@@ -8136,6 +8475,10 @@
 				"pages": {
 					"collapsed": "./icons/folders/folder-sky-code.svg",
 					"expanded": "./icons/folders/folder-sky-code.svg"
+				},
+				"photos": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
 				},
 				"pipe": {
 					"collapsed": "./icons/folders/folder-pipes.svg",
@@ -8169,6 +8512,10 @@
 					"collapsed": "./icons/folders/folder-react.svg",
 					"expanded": "./icons/folders/folder-react.svg"
 				},
+				"res": {
+					"collapsed": "./icons/folders/folder-assets.svg",
+					"expanded": "./icons/folders/folder-assets.svg"
+				},
 				"resources": {
 					"collapsed": "./icons/folders/folder-assets.svg",
 					"expanded": "./icons/folders/folder-assets.svg"
@@ -8192,6 +8539,14 @@
 				"screens": {
 					"collapsed": "./icons/folders/folder-sky-code.svg",
 					"expanded": "./icons/folders/folder-sky-code.svg"
+				},
+				"screenshot": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
+				},
+				"screenshots": {
+					"collapsed": "./icons/folders/folder-images.svg",
+					"expanded": "./icons/folders/folder-images.svg"
 				},
 				"scripts": {
 					"collapsed": "./icons/folders/folder-red-code.svg",
@@ -10936,7 +11291,7 @@
 				"Kts": "kotlin",
 				"LANG": "i18n",
 				"LEEX": "elixir",
-				"LESS": "less",
+				"LESS": "brackets-sky",
 				"LIQUID": "liquid",
 				"LOCK": "lock",
 				"LTX": "tex",
@@ -10945,7 +11300,7 @@
 				"LUCEE": "coldfusion",
 				"Lang": "i18n",
 				"Leex": "elixir",
-				"Less": "less",
+				"Less": "brackets-sky",
 				"Liquid": "liquid",
 				"Lock": "lock",
 				"Ltx": "tex",
@@ -11638,7 +11993,7 @@
 				"kts": "kotlin",
 				"lang": "i18n",
 				"leex": "elixir",
-				"less": "less",
+				"less": "brackets-sky",
 				"liquid": "liquid",
 				"lock": "lock",
 				"ltx": "tex",
@@ -12284,6 +12639,9 @@
 				},
 				"folder-js": {
 					"path": "./icons/folders/folder-js.svg"
+				},
+				"folder-kadence": {
+					"path": "./icons/folders/folder-kadence.svg"
 				},
 				"folder-layout": {
 					"path": "./icons/folders/folder-layout.svg"
