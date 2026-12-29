@@ -1,4 +1,4 @@
-import { mkdir, readFile, realpath } from "node:fs/promises";
+import { mkdir, readFile, realpath, rm } from "node:fs/promises";
 import path from "node:path";
 import { Ajv } from "ajv";
 import { simpleGit } from "simple-git";
@@ -77,7 +77,7 @@ assertUpstreamLicensePreserved(upstreamLicense, projectLicense);
 const symbolsIconsRoot = await realpath(path.join(symbolsCacheDirectory, "src", "icons"));
 for (const zedTheme of zedIconThemeFamily.themes) {
 	for (const { path: iconPath } of Object.values(zedTheme.file_icons)) {
-		const relativePath = iconPath.replace(/^\.\//, "");
+		const relativePath = path.posix.normalize(iconPath);
 		if (generatedFiles.has(relativePath)) continue;
 		// Resolve symlinks and confirm the artwork lives in the bundled tree.
 		const realIconPath = await realpath(path.join(symbolsCacheDirectory, "src", iconPath));
@@ -113,6 +113,13 @@ for (const [relativePath, fileBytes] of generatedFiles) {
 		await mkdir(path.dirname(destinationPath), { recursive: true });
 		await Bun.write(destinationPath, fileBytes);
 	}
+}
+// Icons that upstream removed or renamed must not linger in the extension.
+for await (const iconPath of new Bun.Glob("icons/**/*.svg").scan({ cwd: projectRoot })) {
+	const relativePath = iconPath.replaceAll(path.sep, "/");
+	if (generatedFiles.has(relativePath)) continue;
+	if (isCheckMode) mismatchedFiles.push(`${relativePath} (unreferenced)`);
+	else await rm(path.join(projectRoot, relativePath));
 }
 if (mismatchedFiles.length)
 	throw new Error(
