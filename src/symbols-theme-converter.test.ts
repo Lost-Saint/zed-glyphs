@@ -85,6 +85,19 @@ test("light language overrides preserve the base LESS fallback", () => {
 	).toBe("./icons/files/code.svg");
 });
 
+test("folders named like built-in object properties keep their own icons", () => {
+	const symbolsTheme = createSymbolsThemeFixture();
+	symbolsTheme.folderNames = JSON.parse('{"constructor":"open","__proto__":"open"}');
+	symbolsTheme.folderNamesExpanded = { valueOf: "open" };
+	const zedTheme = createZedIconThemeFamily(symbolsTheme, "Maintainer").themes[0];
+	const folders = new Map(Object.entries(zedTheme?.named_directory_icons ?? {}));
+	const folder = "./icons/folders/folder.svg";
+	const open = "./icons/folders/folder-open.svg";
+	expect(folders.get("constructor")).toEqual({ collapsed: open, expanded: open });
+	expect(folders.get("__proto__")).toEqual({ collapsed: open, expanded: open });
+	expect(folders.get("valueOf")).toEqual({ collapsed: folder, expanded: open });
+});
+
 test("case aliases preserve explicit mappings and special object keys", () => {
 	const symbolsTheme = createSymbolsThemeFixture();
 	symbolsTheme.fileNames = JSON.parse(

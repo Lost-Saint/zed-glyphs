@@ -13,9 +13,16 @@ function addCaseAliases(associations: Record<string, string> = {}) {
 		aliases[name.toUpperCase()] ??= iconId;
 		aliases[name.charAt(0).toUpperCase() + name.slice(1)] ??= iconId;
 	}
-	return Object.fromEntries(
-		Object.entries({ ...aliases, ...associations }).sort(([a], [b]) =>
-			a < b ? -1 : a > b ? 1 : 0,
+	return sortAssociations({ ...aliases, ...associations });
+}
+
+// The result has no prototype, so looking up a name like `constructor` cannot
+// return an inherited property.
+function sortAssociations(associations: Record<string, string>): Record<string, string> {
+	return Object.assign(
+		Object.create(null),
+		Object.fromEntries(
+			Object.entries(associations).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)),
 		),
 	);
 }
