@@ -1,4 +1,5 @@
 import path from "node:path";
+import { languageAssociations } from "./language-associations";
 import type { SymbolsTheme } from "./types/symbols-icon-theme";
 import type { IconTheme, IconThemeFamily } from "./types/zed-icon-theme";
 
@@ -27,6 +28,16 @@ function sortAssociations(associations: Record<string, string>): Record<string, 
 	);
 }
 
+function createLanguageSuffixes(languageIds: Record<string, string>) {
+	const suffixes: Record<string, string> = {};
+	for (const [languageId, names] of Object.entries(languageAssociations)) {
+		const iconId = languageIds[languageId];
+		if (!iconId) continue;
+		for (const name of names) suffixes[name] = iconId;
+	}
+	return addCaseAliases(suffixes);
+}
+
 export function createZedIconThemeFamily(
 	symbolsTheme: SymbolsTheme,
 	authorName: string,
@@ -44,12 +55,6 @@ export function createZedIconThemeFamily(
 			...symbolsTheme.languageIds,
 			...appearanceTheme.languageIds,
 		};
-		// Upstream has a dangling LESS extension ID. Its language mapping
-		// supplies the intended artwork. Leave a future dedicated icon intact.
-		if (!iconDefinitions.less && languageIds.less) {
-			const lessIconDefinition = iconDefinitions[languageIds.less];
-			if (lessIconDefinition) iconDefinitions.less = lessIconDefinition;
-		}
 		// `default` is Zed's reserved fallback key, assigned below. An upstream
 		// definition with that ID could not be represented, so fail loudly.
 		if (Object.hasOwn(iconDefinitions, "default")) {
@@ -81,9 +86,13 @@ export function createZedIconThemeFamily(
 			...symbolsTheme.fileNames,
 			...appearanceTheme.fileNames,
 		});
-		const fileSuffixes = addCaseAliases({
-			...symbolsTheme.fileExtensions,
-			...appearanceTheme.fileExtensions,
+		// Upstream's explicit extensions win over the language-derived ones.
+		const fileSuffixes = sortAssociations({
+			...createLanguageSuffixes(languageIds),
+			...addCaseAliases({
+				...symbolsTheme.fileExtensions,
+				...appearanceTheme.fileExtensions,
+			}),
 		});
 		for (const iconId of [...Object.values(fileStems), ...Object.values(fileSuffixes)])
 			resolveIconPath(iconId);

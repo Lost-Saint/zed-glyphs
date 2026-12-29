@@ -96,6 +96,8 @@ missing definitions or paths outside the bundled SVG tree.
   operations.
 - `src/input-validation.ts` validates upstream data and project manifests at runtime.
 - `src/symbols-theme-converter.ts` converts Symbols themes to Zed themes.
+- `src/language-associations.ts` lists the filenames and extensions that stand in for upstream's
+  VS Code language mappings.
 - `src/types/` contains the input and output data shapes.
 - `schemas/icon-theme.json` is the vendored Zed output schema used during generation.
 - `upstream.json` records the exact Symbols repository and commit.

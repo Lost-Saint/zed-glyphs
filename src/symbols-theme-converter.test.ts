@@ -43,13 +43,27 @@ test("light overrides inherit other mappings without altering dark icons", () =>
 	expect(lightTheme?.file_stems["Cargo.toml"]).toBe("code");
 });
 
-test("repairs upstream LESS association from its language mapping", () => {
+test("maps language artwork to the names Zed can match", () => {
 	const symbolsTheme = createSymbolsThemeFixture();
-	symbolsTheme.fileExtensions = { less: "less" };
-	symbolsTheme.languageIds = { less: "code" };
-	expect(
-		createZedIconThemeFamily(symbolsTheme, "Maintainer").themes[0]?.file_icons.less?.path,
-	).toBe("./icons/files/code.svg");
+	symbolsTheme.languageIds = { typescript: "code", makefile: "git" };
+	symbolsTheme.light = { languageIds: { makefile: "code" } };
+	const [darkTheme, lightTheme] = createZedIconThemeFamily(symbolsTheme, "Maintainer").themes;
+	expect(darkTheme?.file_suffixes.mts).toBe("code");
+	expect(darkTheme?.file_suffixes.Makefile).toBe("git");
+	expect(darkTheme?.file_suffixes.makefile).toBe("git");
+	expect(lightTheme?.file_suffixes.mts).toBe("code");
+	expect(lightTheme?.file_suffixes.Makefile).toBe("code");
+	expect(darkTheme?.file_suffixes).not.toHaveProperty("pyi");
+});
+
+test("explicit upstream extensions win over language artwork", () => {
+	const symbolsTheme = createSymbolsThemeFixture();
+	symbolsTheme.fileExtensions = { mts: "git" };
+	symbolsTheme.languageIds = { typescript: "code" };
+	const zedTheme = createZedIconThemeFamily(symbolsTheme, "Maintainer").themes[0];
+	expect(zedTheme?.file_suffixes.mts).toBe("git");
+	expect(zedTheme?.file_suffixes.MTS).toBe("git");
+	expect(zedTheme?.file_suffixes.cts).toBe("code");
 });
 
 test("rejects missing definitions and paths outside bundled icons", () => {
@@ -73,16 +87,6 @@ test("expanded-only folder mappings use the default collapsed icon", () => {
 		collapsed: "./icons/folders/folder.svg",
 		expanded: "./icons/folders/folder-open.svg",
 	});
-});
-
-test("light language overrides preserve the base LESS fallback", () => {
-	const symbolsTheme = createSymbolsThemeFixture();
-	symbolsTheme.fileExtensions = { less: "less" };
-	symbolsTheme.languageIds = { less: "code" };
-	symbolsTheme.light = { languageIds: { javascript: "code" } };
-	expect(
-		createZedIconThemeFamily(symbolsTheme, "Maintainer").themes[1]?.file_icons.less?.path,
-	).toBe("./icons/files/code.svg");
 });
 
 test("folders named like built-in object properties keep their own icons", () => {
