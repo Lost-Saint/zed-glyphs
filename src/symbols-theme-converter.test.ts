@@ -22,7 +22,9 @@ function createSymbolsThemeFixture(): SymbolsTheme {
 
 test("preserves IDs, mixed-case filenames, compound suffixes and default", () => {
 	const zedTheme = createZedIconThemeFamily(createSymbolsThemeFixture(), "Maintainer").themes[0];
-	if (!zedTheme) throw new Error("Expected a dark theme");
+	if (!zedTheme) {
+		throw new Error("Expected a dark theme");
+	}
 	expect(zedTheme.file_stems["Cargo.toml"]).toBe("code");
 	expect(zedTheme.file_stems["cargo.toml"]).toBe("code");
 	expect(zedTheme.file_stems[".gitignore"]).toBe("git");

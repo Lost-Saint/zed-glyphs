@@ -2,7 +2,15 @@
 	"$schema": "https://biomejs.dev/schemas/2.6.12/schema.json",
 	"files": {
 		"ignoreUnknown": false,
-		"includes": ["**", "!!icon_themes", "!!icons", "!!schemas", "!!.cache", "!**/*.md", "!**/*.yml"]
+		"includes": [
+			"**",
+			"!!icon_themes",
+			"!!icons",
+			"!!schemas",
+			"!!.cache",
+			"!**/*.md",
+			"!**/*.yml"
+		]
 	},
 	"formatter": {
 		"enabled": true,
@@ -13,7 +21,8 @@
 	"linter": {
 		"enabled": true,
 		"rules": {
-			"preset": "recommended"
+			"preset": "recommended",
+			"style": { "useBlockStatements": "error" }
 		}
 	},
 	"assist": {

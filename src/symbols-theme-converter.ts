@@ -32,8 +32,12 @@ function createLanguageSuffixes(languageIds: Record<string, string>) {
 	const suffixes: Record<string, string> = {};
 	for (const [languageId, names] of Object.entries(languageAssociations)) {
 		const iconId = languageIds[languageId];
-		if (!iconId) continue;
-		for (const name of names) suffixes[name] = iconId;
+		if (!iconId) {
+			continue;
+		}
+		for (const name of names) {
+			suffixes[name] = iconId;
+		}
 	}
 	return addCaseAliases(suffixes);
 }
@@ -62,7 +66,9 @@ export function createZedIconThemeFamily(
 		}
 		const resolveIconPath = (iconId: string) => {
 			const iconDefinition = iconDefinitions[iconId];
-			if (!iconDefinition) throw new Error(`Missing upstream icon definition: ${iconId}`);
+			if (!iconDefinition) {
+				throw new Error(`Missing upstream icon definition: ${iconId}`);
+			}
 			const iconPath = iconDefinition.iconPath;
 			// Keep artwork inside the bundled SVG tree. Normalize first so a path
 			// like `./icons/../outside.svg` cannot slip past the prefix check.
@@ -94,8 +100,9 @@ export function createZedIconThemeFamily(
 				...appearanceTheme.fileExtensions,
 			}),
 		});
-		for (const iconId of [...Object.values(fileStems), ...Object.values(fileSuffixes)])
+		for (const iconId of [...Object.values(fileStems), ...Object.values(fileSuffixes)]) {
 			resolveIconPath(iconId);
+		}
 		const folderAssociations = addCaseAliases({
 			...symbolsTheme.folderNames,
 			...appearanceTheme.folderNames,

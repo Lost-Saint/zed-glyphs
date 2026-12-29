@@ -27,13 +27,16 @@ const upstreamSource = parseUpstreamSource(
 const symbolsCacheDirectory = path.join(projectRoot, ".cache", "symbols");
 await mkdir(symbolsCacheDirectory, { recursive: true });
 const symbolsRepository = simpleGit(symbolsCacheDirectory);
-if (!(await Bun.file(path.join(symbolsCacheDirectory, ".git", "config")).exists()))
+if (!(await Bun.file(path.join(symbolsCacheDirectory, ".git", "config")).exists())) {
 	await symbolsRepository.init();
+}
 let upstreamCommit: string = upstreamSource.commit;
 if (isUpdateMode) {
 	const remoteHead = await symbolsRepository.listRemote([upstreamSource.repository, "HEAD"]);
 	upstreamCommit = remoteHead.split(/\s/)[0] ?? "";
-	if (!/^[a-f0-9]{40}$/.test(upstreamCommit)) throw new Error("Could not resolve upstream HEAD");
+	if (!/^[a-f0-9]{40}$/.test(upstreamCommit)) {
+		throw new Error("Could not resolve upstream HEAD");
+	}
 }
 try {
 	await symbolsRepository.raw(["cat-file", "-e", `${upstreamCommit}^{commit}`]);
@@ -53,8 +56,9 @@ const extensionManifest = parseExtensionManifest(
 	Bun.TOML.parse(await Bun.file(path.join(projectRoot, "extension.toml")).text()),
 );
 const packageManifest = await Bun.file(path.join(projectRoot, "package.json")).json();
-if (packageManifest.version !== extensionManifest.version)
+if (packageManifest.version !== extensionManifest.version) {
 	throw new Error("package.json and extension.toml versions must match");
+}
 const zedIconThemeFamily = createZedIconThemeFamily(
 	symbolsTheme,
 	extensionManifest.authors.join(", "),
@@ -62,8 +66,9 @@ const zedIconThemeFamily = createZedIconThemeFamily(
 );
 const iconThemeSchema = await Bun.file(path.join(projectRoot, "schemas/icon-theme.json")).json();
 const validateIconTheme = new Ajv({ strict: false }).compile(iconThemeSchema);
-if (!validateIconTheme(zedIconThemeFamily))
+if (!validateIconTheme(zedIconThemeFamily)) {
 	throw new Error(JSON.stringify(validateIconTheme.errors, null, 2));
+}
 const generatedFiles = new Map<string, Uint8Array>();
 const encodeUtf8 = (text: string) => new TextEncoder().encode(text);
 generatedFiles.set(
@@ -78,15 +83,21 @@ const symbolsIconsRoot = await realpath(path.join(symbolsCacheDirectory, "src", 
 for (const zedTheme of zedIconThemeFamily.themes) {
 	for (const { path: iconPath } of Object.values(zedTheme.file_icons)) {
 		const relativePath = path.posix.normalize(iconPath);
-		if (generatedFiles.has(relativePath)) continue;
+		if (generatedFiles.has(relativePath)) {
+			continue;
+		}
 		// Resolve symlinks and confirm the artwork lives in the bundled tree.
 		const realIconPath = await realpath(path.join(symbolsCacheDirectory, "src", iconPath));
 		const insideIconsTree =
 			realIconPath === symbolsIconsRoot ||
 			realIconPath.startsWith(`${symbolsIconsRoot}${path.sep}`);
-		if (!insideIconsTree) throw new Error(`Icon escapes the bundled tree: ${iconPath}`);
+		if (!insideIconsTree) {
+			throw new Error(`Icon escapes the bundled tree: ${iconPath}`);
+		}
 		const iconBytes = await readFile(realIconPath);
-		if (!isSvgDocument(iconBytes)) throw new Error(`Invalid SVG: ${iconPath}`);
+		if (!isSvgDocument(iconBytes)) {
+			throw new Error(`Invalid SVG: ${iconPath}`);
+		}
 		generatedFiles.set(relativePath, iconBytes);
 	}
 }
@@ -107,8 +118,9 @@ for (const [relativePath, fileBytes] of generatedFiles) {
 		if (
 			!(await generatedFile.exists()) ||
 			!Buffer.from(await generatedFile.arrayBuffer()).equals(Buffer.from(fileBytes))
-		)
+		) {
 			mismatchedFiles.push(relativePath);
+		}
 	} else {
 		await mkdir(path.dirname(destinationPath), { recursive: true });
 		await Bun.write(destinationPath, fileBytes);
@@ -117,14 +129,20 @@ for (const [relativePath, fileBytes] of generatedFiles) {
 // Icons that upstream removed or renamed must not linger in the extension.
 for await (const iconPath of new Bun.Glob("icons/**/*.svg").scan({ cwd: projectRoot })) {
 	const relativePath = iconPath.replaceAll(path.sep, "/");
-	if (generatedFiles.has(relativePath)) continue;
-	if (isCheckMode) mismatchedFiles.push(`${relativePath} (unreferenced)`);
-	else await rm(path.join(projectRoot, relativePath));
+	if (generatedFiles.has(relativePath)) {
+		continue;
+	}
+	if (isCheckMode) {
+		mismatchedFiles.push(`${relativePath} (unreferenced)`);
+	} else {
+		await rm(path.join(projectRoot, relativePath));
+	}
 }
-if (mismatchedFiles.length)
+if (mismatchedFiles.length) {
 	throw new Error(
 		`Generated files are out of date. Run bun run build:\n${mismatchedFiles.join("\n")}`,
 	);
+}
 console.log(
 	`${isCheckMode ? "Verified" : "Built"} ${extensionManifest.name}: ${[...generatedFiles.keys()].filter((filePath) => filePath.startsWith("icons/")).length} icons, Symbols commit ${upstreamCommit.slice(0, 12)}.`,
 );
