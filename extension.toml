@@ -1,6 +1,6 @@
 id = "glyph-icons"
 name = "Glyph"
-version = "0.1.0"
+version = "0.2.0"
 schema_version = 1
 authors = ["Lost-Saint"]
 description = "Symbols file and folder icons for Zed, with light and dark variants."

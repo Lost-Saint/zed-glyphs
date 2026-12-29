@@ -1,6 +1,6 @@
 {
 	"name": "zed-glyphs",
-	"version": "0.1.0",
+	"version": "0.2.0",
 	"description": "Symbols file and folder icons for Zed, with light and dark variants.",
 	"private": true,
 	"type": "module",
